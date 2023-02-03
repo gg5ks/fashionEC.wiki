@@ -10,9 +10,12 @@
 * 作業が終わったらdevelopにマージする
 * developからreleaseを切る→releaseでデプロイ検証→master,developにマージする
 
-# Commit Timing
-## 
+# Commit
+## commit-timing
+* ディレクトリ作成時
+* 機能完成時
 
-# Commit message
+
+## Commit-message
 
 # pull request
