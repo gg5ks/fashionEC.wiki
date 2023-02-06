@@ -1,5 +1,10 @@
 # Flow
 # Define
+## Roles
+* Code owner - RM
+* Coder - S
+* Coder - M
+
 ## branch
 ### branch-name
 * master:マスター（大元）
