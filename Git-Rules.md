@@ -20,11 +20,16 @@
 
 ## Commit-message
 ### FMT
-【<　Type　>　:　 #<　Issue Number　> <Title>】
+【<　Type　>　:　 #<　Issue Number　> <　Title　>】
 
+### Type
 * chore:ディレクトリ作成・変更
 * feat:機能追加
 * fix:UI/UX修正
 * refactor:機能修正(UI/UX以外)
+
+### IssueNumber
+
+### Title
 
 ## pull request
