@@ -22,11 +22,12 @@
 * git push origin branch名
 
 ### (1)Pullrequest
+(※)別途PullrequestFMTを参照
 * Githubで対象のブランチを選択し、「New Pull Request」をクリック
 * マージ元・先のブランチの設定
 　　feature-* => development
 * レビュアーの設定
-* レビュー内容の入力
+* レビュー内容の入力(※)
 * レビュー・マージ対象のソースコードを確認
 
 ### (1)merge development
