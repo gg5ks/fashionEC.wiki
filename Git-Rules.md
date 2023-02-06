@@ -47,6 +47,13 @@ What's add or update or delete???
 ### How to
 https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request
 
+### setting
+* code owner
+> Application repository => .github/CODEOWNERS の設置
+> Github Setting => .github/CODEOWNERSで指定したアカウントをレビュアーとして設定
+* マージにプルリクエストを必須
+* 1人以上の承認が必須
+
 # ReferenceMaterial
 ### Main
 * https://qiita.com/itosho/items/9565c6ad2ffc24c09364
@@ -62,3 +69,6 @@ https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/propos
 * https://qiita.com/cotolier_risa/items/210db74e6496d4359be7
 * https://note.com/koushikagawa/n/n500e2f4d4019
 * https://qiita.com/tkmd35/items/9612c03dc60b1c516969
+
+### Pull request setting
+* https://dev.classmethod.jp/articles/github-main-branch-protection/
