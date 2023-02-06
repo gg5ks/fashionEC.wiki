@@ -38,8 +38,9 @@ What's add or update or delete???
 
 ///ex) 利用者‐利用者登録（user new）作成
 
-## pull request
-
+## Pull request
+### How to
+https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request
 
 # ReferenceMaterial
 ### Main
