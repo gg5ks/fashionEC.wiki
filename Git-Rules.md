@@ -20,7 +20,7 @@
 
 ## Commit-message
 ### FMT
-<Type>: #<Issue Number> <Title>
+【<Type>: #<Issue Number> <Title>】
 
 * chore:ディレクトリ作成・変更
 * feat:機能追加
