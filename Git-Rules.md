@@ -1,12 +1,16 @@
 # Flow
 (0):毎日の作業
+(1):レビュー毎
+(2):進捗報告毎
 
 ### development branch の作成
-### (0)feature-* branchの作成
+### (1)feature-* branchの作成
 ### (0)coding
 ### (0)commit
 ### (0)push feature-*
-### (0)marge development 
+### (1)pull request
+### (1)marge development
+### (2)marge master
 
 # Define
 ## Roles
