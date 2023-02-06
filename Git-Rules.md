@@ -37,3 +37,20 @@ What's add or update or delete???
 ///ex) 利用者‐利用者登録（user new）作成
 
 ## pull request
+
+
+# ReferenceMaterial
+### Main
+* https://qiita.com/itosho/items/9565c6ad2ffc24c09364
+* https://zenn.dev/itosho/articles/git-commit-message-2023
+
+### Commit message
+* https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/
+* https://medium.com/swlh/writing-better-commit-messages-9b0b6ff60c67
+* https://postd.cc/how-to-write-a-git-commit-message/
+* https://meetup-jp.toast.com/839
+
+### Issue
+* https://qiita.com/cotolier_risa/items/210db74e6496d4359be7
+* https://note.com/koushikagawa/n/n500e2f4d4019
+* https://qiita.com/tkmd35/items/9612c03dc60b1c516969
