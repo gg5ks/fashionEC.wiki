@@ -1,10 +1,12 @@
 # Flow
+(0):毎日の作業
+
 ### development branch の作成
-### feature-* branchの作成
-### coding
-### commit
-### push feature-*
-### marge development 
+### (0)feature-* branchの作成
+### (0)coding
+### (0)commit
+### (0)push feature-*
+### (0)marge development 
 
 # Define
 ## Roles
