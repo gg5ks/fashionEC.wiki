@@ -7,4 +7,4 @@
   (※)　随時修正
 
 * SQL
-　=> Xampp Mysql 記載必須項目
+　=> Xampp Mysql 記載SQL文
