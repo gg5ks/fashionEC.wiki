@@ -31,5 +31,8 @@
 ### IssueNumber
 
 ### Title
+What's add or update or delete???
+* user (or admin)-directory
+ex) 利用者‐利用者登録（user new）作成
 
 ## pull request
