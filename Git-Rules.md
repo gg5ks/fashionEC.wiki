@@ -1,16 +1,40 @@
 # Flow
-(0):毎日の作業
-(1):レビュー毎
-(2):進捗報告毎
+* (0):毎日の作業
+* (1):レビュー毎
+* (2):進捗報告毎
 
 ### development branch の作成
+* Create branch:{新しいブランチ名}from master
+* Create branch:{新しいブランチ名}from {既存のブランチ名}
+
 ### (1)feature-* branchの作成
+* git checkout (branch名)
+* Create branch:{新しいブランチ名}from {既存のブランチ名}
+
 ### (0)coding
+* git checkout branch名
+
 ### (0)commit
+* git add 追加するファイル
+* git commit -m "コミットメッセージ（FMT：<　Type　>　:　 #<　Issue Number　> <　Title　>）"
+
 ### (0)push feature-*
-### (1)pull request
-### (1)marge development
-### (2)marge master
+* git push origin branch名
+
+### (1)Pullrequest
+* Githubで対象のブランチを選択し、「New Pull Request」をクリック
+* マージ元・先のブランチの設定
+　　feature-* => development
+* レビュアーの設定
+* レビュー内容の入力
+* レビュー・マージ対象のソースコードを確認
+
+### (1)merge development
+* GitHub(Pull requests)タブを開き、(Files changed)から変更されたソースコードを確認
+* 指摘：コメントを追加
+* Conversationタブ「Merge pull request」をクリックしてレビューを完了
+
+### (2)merge master
 
 # Define
 ## Roles
