@@ -29,6 +29,8 @@
 * refactor:機能修正(UI/UX以外)
 
 ### IssueNumber
+作成済みのIssueを参照して、#を用いて記載すること
+#2で記載するとリンクになる
 
 ### Title
 What's add or update or delete???
