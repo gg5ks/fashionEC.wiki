@@ -50,8 +50,11 @@ https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/propos
 ### setting
 * code owner
 > Application repository => .github/CODEOWNERS の設置
+
 > Github Setting => .github/CODEOWNERSで指定したアカウントをレビュアーとして設定
+
 * マージにプルリクエストを必須
+
 * 1人以上の承認が必須
 
 # ReferenceMaterial
