@@ -8,3 +8,6 @@
 
 * SQL
 　=> Xampp Mysql 記載SQL文
+
+* Repository Setting Files
+　=> 運用上設定が必要だったファイル
