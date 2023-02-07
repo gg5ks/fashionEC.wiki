@@ -39,9 +39,14 @@
 
 # Define
 ## Roles
+### members
 * Code owner - RM
 * Coder - S
 * Coder - M
+
+### role range
+* RM - master branch
+* S,M - development branch , feature -* branch
 
 ## branch
 ### branch-name
