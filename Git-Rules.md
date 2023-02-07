@@ -3,7 +3,7 @@
 * (1):レビュー毎
 * (2):進捗報告毎
 
-### development branch の作成
+### develop branch の作成
 * Create branch:{新しいブランチ名}from master
 * Create branch:{新しいブランチ名}from {既存のブランチ名}
 
@@ -25,12 +25,12 @@
 (※)別途PullrequestFMTを参照
 * Githubで対象のブランチを選択し、「New Pull Request」をクリック
 * マージ元・先のブランチの設定
-　　feature-* => development
+　　feature-* => develop
 * レビュアーの設定
 * レビュー内容の入力(※)
 * レビュー・マージ対象のソースコードを確認
 
-### (1)merge development
+### (1)merge develop
 * GitHub(Pull requests)タブを開き、(Files changed)から変更されたソースコードを確認
 * 指摘：コメントを追加
 * Conversationタブ「Merge pull request」をクリックしてレビューを完了
@@ -46,7 +46,7 @@
 
 ### role range
 * RM - master branch
-* S,M - development branch , feature -* branch
+* S,M - develop branch , feature -* branch
 
 ## branch
 ### branch-name
