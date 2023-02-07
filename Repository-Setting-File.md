@@ -4,6 +4,7 @@
 * 記載ファイル：CODEOWNERS
 
 # Github
+## .github
 ### CODEOWNERS
 ブランチごとにプルリクエストオーナーを指定
 * master:RM
