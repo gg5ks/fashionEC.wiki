@@ -73,13 +73,13 @@
 
 ### IssueNumber
 作成済みのIssueを参照して、#を用いて記載すること
-#2で記載するとリンクになる
+#1 で記載するとリンクになる
 
 ### Title
-What's add or update or delete???
-* user (or admin)-directory
+FMT: directory + 要約
 
-///ex) 利用者‐利用者登録（user new）作成
+> ///ex) 利用者‐会員登録（user new）ディレクトリ作成
+> ///ex) 利用者‐会員登録（user new）機能実装
 
 ## Pull request
 ### How to
