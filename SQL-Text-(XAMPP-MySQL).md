@@ -1,4 +1,4 @@
-#DATABASE
+# DATABASE
 
 ・CREATE DATABASE fashionEC_db;
 
