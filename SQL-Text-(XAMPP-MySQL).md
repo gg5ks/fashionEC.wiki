@@ -1,4 +1,5 @@
 #DATABASE
+
 ・CREATE DATABASE fachionEC_db
 
 # Admins
