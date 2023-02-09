@@ -18,11 +18,11 @@
 
 テーブル作成
 
-CREATE TABLE Colors (color_id intege NOT NULL AUTO_INCREMENT, color_name varchar(32), color_category integer, color_css_number varchar(32), PRIMARY KEY (color_id));
+・CREATE TABLE Colors (color_id intege NOT NULL AUTO_INCREMENT, color_name varchar(32), color_category integer, color_css_number varchar(32), PRIMARY KEY (color_id));
 
 色レコード挿入
 
-INSERT INTO Colors (color_name, color_category, color_css_number) VALUES
+・INSERT INTO Colors (color_name, color_category, color_css_number) VALUES
 ('white', 00, '#ffffff'),
 ('gray', 07, '#808080'),
 ('black', 09, '#000000'),
