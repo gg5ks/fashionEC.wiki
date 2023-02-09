@@ -15,8 +15,9 @@
 * git checkout branch名
 
 ### (0)commit
-* git add 追加するファイル
-* git commit -m "コミットメッセージ（FMT：<　Type　>　:　 #<　Issue Number　> <　Title　>）"
+* remote repository pull => 1,アプリケーションを右クリック　2,プルをクリック　
+* git add 追加ファイル => eclipse +button click
+* git commit -m => eclipse comment field 「"コミットメッセージ（FMT：<　Type　>　:　 #<　Issue Number　> <　Title　>）"」
 
 ### (0)push feature-*
 * git push origin branch名
