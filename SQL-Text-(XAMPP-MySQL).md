@@ -45,3 +45,21 @@
 テーブル作成
 
 ・CREATE TABLE Products (product_id integer NOT NULL AUTO_INCREMENT, product_master_id integer, product_color_id integer, product_size varchar(32), stock_quantity integer, product_delete_flag boolean DEFAULT 0, admin_id integer, PRIMARY KEY (product_id), FOREIGN KEY (admin_id) REFERENCES Admins (admin_id), FOREIGN KEY (product_master_id) REFERENCES ProductMasters (product_master_id), FOREIGN KEY (product_color_id) REFERENCES Colors (color_id));
+
+
+# Users
+
+テーブル作成
+
+・Create table Users (
+   user_id integer NOT NULL AUTO_INCREMENT,
+   user_name varchar(32),
+   user_delete_flag boolean default 0,
+   user_email varchar(32),
+   user_password varchar(32),
+   user_postid integer,
+   user_address varchar(255),
+   user_tell varchar(32),
+   user_created_at datetime DEFAULT CURRENT_TIMESTAMP,
+   PRIMARY KEY (user_id)
+ );
