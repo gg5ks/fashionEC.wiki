@@ -63,3 +63,10 @@
    user_created_at datetime DEFAULT CURRENT_TIMESTAMP,
    PRIMARY KEY (user_id)
  );
+
+ユーザーレコードの挿入
+Insert into Users (
+   user_name,user_email,user_password,user_postid,user_address,user_tell
+)values(
+   "user","u","u",1234567,"user and user","1234567890"
+);
