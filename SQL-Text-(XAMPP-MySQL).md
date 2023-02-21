@@ -70,3 +70,15 @@ Insert into Users (
 )values(
    "user","u","u",1234567,"user and user","1234567890"
 );
+
+# Cart_items
+・Create table Cart_items (
+cart_item_id integer NOT NULL AUTO_INCREMENT,
+user_id integer,product_id integer,
+product_quantity integer,
+cart_added_date datetime,
+cart_delete_flg boolean DEFAULT 0, 
+PRIMARY KEY (cart_item_id), 
+FOREIGN KEY (product_id) REFERENCES Products (product_id),
+FOREIGN KEY (user_id) REFERENCES Users (user_id)
+);
