@@ -73,6 +73,7 @@ Insert into Users (
 
 # Cart_items
 テーブル作成
+
 ・Create table Cart_items (
 cart_item_id integer NOT NULL AUTO_INCREMENT,
 user_id integer,
