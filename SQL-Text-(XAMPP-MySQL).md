@@ -72,9 +72,11 @@ Insert into Users (
 );
 
 # Cart_items
+テーブル作成
 ・Create table Cart_items (
 cart_item_id integer NOT NULL AUTO_INCREMENT,
-user_id integer,product_id integer,
+user_id integer,
+product_id integer,
 product_quantity integer,
 cart_added_date datetime,
 cart_delete_flg boolean DEFAULT 0, 
